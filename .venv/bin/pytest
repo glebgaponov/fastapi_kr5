@@ -1,0 +1,10 @@
+#!/bin/sh
+'''exec' "/Users/glebdremin/Library/Application Support/Claude/local-agent-mode-sessions/57438a1e-4a35-43ba-83f0-45a2b1249d20/7e13c6f1-4d40-4578-bc94-850c0d638a7e/local_f51fd685-321e-4ce4-acae-e780fc4be276/outputs/fastapi_kr5 2/.venv/bin/python3" "$0" "$@"
+' '''
+# -*- coding: utf-8 -*-
+import re
+import sys
+from pytest import console_main
+if __name__ == '__main__':
+    sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])
+    sys.exit(console_main())
